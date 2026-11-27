@@ -1,0 +1,4 @@
+# Ubuntu 22.04, Python 3.10. Keep the pre-4.0 standalone manager.
+os-ken==2.6.0
+eventlet==0.33.3
+dnspython==2.3.0
